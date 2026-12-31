@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470" fill="none" stroke="#203651" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="306" cy="437" rx="175" ry="12" fill="#3383b5" opacity=".26" stroke="none"/>
+  <!-- A trail from the pointer to the floating artboard -->
+  <path d="M49 144C5 190 21 260 77 267c51 6 39-55 6-29-34 28 6 113 83 98" stroke-width="3.5" stroke-dasharray="7 11"/>
+  <path d="M252 58q-3-14-18-25m37 21 3-28m15 37 14-17M45 297l-20 9m27 8-12 12" stroke="white" stroke-width="7"/>
+  <path d="M463 366q28-3 48-25m-28 33 25-11M103 195l-24-2m28 20-16 6" stroke-width="4"/>
+  <g fill="#ffe148" stroke-width="4.5">
+    <path d="M335 74q21-5 25-30 4 26 24 29-19 6-24 29-5-23-25-28Z"/>
+    <path d="M534 320q26-4 30-32 5 26 27 31-24 5-27 34-6-28-30-33Z"/>
+    <path d="M70 382q19-5 22-25 4 20 20 24-16 5-19 24-5-19-23-23Z"/>
+  </g>
+  <g fill="#fff" stroke-width="3.5">
+    <circle cx="182" cy="55" r="6"/><circle cx="567" cy="247" r="6"/><circle cx="145" cy="426" r="4"/>
+  </g>
+  <!-- Running shoes -->
+  <path d="M247 319q-6 57-51 62m126-56q28 58 75 67" stroke-width="17"/>
+  <path d="M247 319q-6 57-51 62m126-56q28 58 75 67" stroke-width="7" stroke="#fff"/>
+  <g transform="rotate(-35 177 374)">
+    <path d="M155 336c-15-24-43-8-30 24 7 19 27 39 49 54q9 6 15-3l19-31q6-9-6-14l-20-9q-7-3-15 5Z" fill="#ff887c"/>
+    <path d="M123 337c-18 20 20 69 54 83q8 3 15-11c-31-10-68-51-69-72Z" fill="#fff"/>
+    <path d="m153 356 9-4m-4 13 7-4" stroke="#fff" stroke-width="4"/>
+  </g>
+  <g transform="rotate(20 417 392)">
+    <path d="M382 409v-25q0-14 10-14l24 1q6 0 9 9 33-38 53-11 15 22-18 37l-67 10Z" fill="#ff887c"/>
+    <path d="M382 405q73-1 100-25 6 19-19 28-30 11-73 11-10 0-8-14Z" fill="#fff"/>
+    <path d="m433 375 5 6m6-12 5 6" stroke="#fff" stroke-width="4"/>
+  </g>
+  <!-- The canvas has a selected, editable landscape and a tool palette. -->
+  <g transform="rotate(-7 285 223)">
+    <path d="M141 144q1-30 30-30l247 2q27 0 27 28l-2 180q-1 25-27 25l-248-2q-26 0-26-26Z" fill="#4e8cc5"/>
+    <path d="M135 136q0-28 29-29l247 2q26 0 26 28l-2 177q0 25-26 26l-245-2q-28-1-28-27Z" fill="#fff"/>
+    <path d="M135 151v-15q0-28 29-29l247 2q26 0 26 28v14Z" fill="#cab4ff"/>
+    <g stroke-width="3.6">
+      <circle cx="161" cy="129" r="7" fill="#ff8777"/><circle cx="186" cy="129" r="7" fill="#ffe148"/><circle cx="211" cy="129" r="7" fill="#72e5ac"/>
+      <path d="M379 131h36" stroke-width="5"/>
+      <path d="M160 177h139v81H160Z" fill="#a9ebff"/>
+      <circle cx="264" cy="200" r="12" fill="#ffe148"/>
+      <path d="m212 258 51-39q6-4 11 0l25 21v18Z" fill="#54cda0"/>
+      <path d="m160 232 41-33q5-4 10 0l57 59H160Z" fill="#9de69b"/>
+      <path d="m187 210 14-11q5-4 10 0l12 12-9-1-7 6-7-7-9 4Z" fill="white" stroke-width="2.8"/>
+      <path d="M160 177h139v81H160Z" stroke="#2879d5"/>
+      <path d="M154 171h12v12h-12Zm139 0h12v12h-12Zm0 81h12v12h-12Zm-139 0h12v12h-12Z" fill="#fff" stroke="#2269bc"/>
+      <path d="M327 184h80m-80 17h55m-55 16h70" stroke-width="6"/>
+      <rect x="326" y="232" width="72" height="26" rx="13" fill="#ffe148"/>
+      <path d="M343 245h35"/>
+    </g>
+    <path d="M230 288v9m99-8v9" stroke-width="10"/>
+    <path d="M261 297q17 6 36-1c-4 32-33 30-36 1Z" fill="#ff8c85" stroke-width="4.5"/>
+    <g fill="#ffaaa3" stroke="none"><ellipse cx="207" cy="306" rx="15" ry="8"/><ellipse cx="351" cy="306" rx="15" ry="8"/></g>
+  </g>
+  <!-- Left hand and pointer -->
+  <path d="M140 274q-31 7-38 26" stroke-width="9"/>
+  <g transform="rotate(-9 108 313)">
+    <path d="M104 282c-7 3-6 14-5 17-18-7-29 6-20 16-8 11-1 22 10 22 5 13 28 10 32-11q4-18-7-27 1-20-10-17Z" fill="#fff"/>
+    <path d="M80 315q3-4 9-3m0 25q-3-8 3-12" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(0 -5) rotate(3 149 336)" stroke-width="4.5">
+    <path d="m105 287 83 32-35 12-17 34Z" fill="#fa857b"/>
+    <path d="m118 299 16 38" stroke="white"/>
+  </g>
+  <!-- A giant pencil in the other hand -->
+  <path d="M435 242q32 10 53-14" stroke-width="9"/>
+  <g transform="rotate(31 500 179)">
+    <path d="M465 66q-1-27 23-28h23q23 0 24 22l-1 197-33 58-36-58Z" fill="#ffe148"/>
+    <path d="M514 104v147l17 5 1-151Z" fill="#ffb444" stroke="none"/>
+    <path d="M465 81V66q-1-27 23-28h23q23 0 24 22v21Z" fill="#ff877e"/>
+    <path d="M465 81h70v25h-70Z" fill="#90e6d5"/>
+    <path d="M480 126v74m0 14v13m0-158q0-15 15-15" stroke="#fff" stroke-width="6"/>
+    <path d="m465 257 11-8 12 8 13-9 11 8 11-8 11 9-33 58Z" fill="#ffedc9"/>
+    <path d="m489 296 12 19 11-20q-12-6-23 1Z" fill="#203651"/>
+    <path d="M480 93h24" stroke-width="4"/>
+  </g>
+  <path d="M474 190q-20 5-9 23c-14 1-24 15-11 24 0 12 10 16 19 13q13 5 24-8c21-25 5-44-11-38 6-12-3-19-12-14Z" fill="#fff"/>
+  <path d="M454 237q0-7 8-9m11 22q-1-9 7-13" stroke-width="3.5"/>
+  <!-- Chat bubble -->
+  <g transform="translate(-16 -21) rotate(-11 102 103)">
+    <path d="M133 143q-36 14-73-2c-56-25-27-96 48-92 72 3 93 62 49 86l3 28Z" fill="#82e7bd"/>
+    <path d="M51 91q5-16 28-23" stroke="white" stroke-width="6"/>
+    <path d="M70 101h2m30 0h2m30 0h2" stroke-width="13"/>
+  </g>
+  <path d="m550 54 2-24m16 29 14-22m-1 39 24-10" stroke-width="5"/>
+</svg>

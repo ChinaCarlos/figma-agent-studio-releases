@@ -1,0 +1,9 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["8n1"],{dJ(e,r,h){h.N(r);var d=h.r("X"),a=h.r("w9");function i(e){let r={a:"a",h1:"h1",h2:"h2",hr:"hr",p:"p",...a.R(),...e.components};return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsxs)(r.h1,{id:"html-互動預覽",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#html-互動預覽",children:"#"}),"HTML 互動預覽"]}),`
+`,(0,d.jsxs)(r.h2,{id:"生成並試用",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#生成並試用",children:"#"}),"生成並試用"]}),`
+`,(0,d.jsx)(r.p,{children:"描述頁面、示例資料、互動和預期結果，明確要求 HTML 預覽。在生成結果中開啟預覽，嘗試按鈕、表單、失敗重試和頁面跳轉。"}),`
+`,(0,d.jsxs)(r.h2,{id:"從已有設計開始",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#從已有設計開始",children:"#"}),"從已有設計開始"]}),`
+`,(0,d.jsx)(r.p,{children:"在 Figma 中選擇一個區域或一組畫板，把選區新增到對話。說明哪些頁面屬於同一流程，哪些狀態需要模擬。"}),`
+`,(0,d.jsxs)(r.h2,{id:"留存與停止",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#留存與停止",children:"#"}),"留存與停止"]}),`
+`,(0,d.jsx)(r.p,{children:"在預覽庫檢視歷史版本，按需要匯出離線 ZIP。關閉不用的預覽，釋放本機資源。"}),`
+`,(0,d.jsx)(r.hr,{}),`
+`,(0,d.jsxs)(r.p,{children:[(0,d.jsx)(r.a,{href:"/zh-TW/guide/quick-start.html",children:"快速開始"})," · ",(0,d.jsx)(r.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · ",(0,d.jsx)(r.a,{href:"/zh-TW/guide/updates.html",children:"版本更新"})]})]})}function t(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...a.R(),...e.components};return r?(0,d.jsx)(r,{...e,children:(0,d.jsx)(i,{...e})}):i(e)}t.__RSPRESS_PAGE_META={},t.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Finteractive-preview.md"]={toc:[{id:"生成並試用",text:"生成並試用",depth:2},{id:"從已有設計開始",text:"從已有設計開始",depth:2},{id:"留存與停止",text:"留存與停止",depth:2}],title:"HTML 互動預覽",headingTitle:"HTML 互動預覽",frontmatter:{}},h.d(r,{},{default:t})}}]);

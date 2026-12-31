@@ -1,0 +1,6 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["qj"],{Sq(e,s,r){r.N(s);var i=r.r("X"),l=r.r("w9");function h(e){let s={a:"a",h1:"h1",hr:"hr",p:"p",...l.R(),...e.components};return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsxs)(s.h1,{id:"skills-技能庫",children:[(0,i.jsx)(s.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#skills-技能庫",children:"#"}),"Skills 技能庫"]}),`
+`,(0,i.jsx)(s.p,{children:"在「設定 → Skills」檢視隨應用提供的技能庫。可以關閉暫時不用的庫，在對話中檢視本次實際讀取的技能。"}),`
+`,(0,i.jsx)(s.p,{children:"使用團隊規範時，可新增公開 GitHub 來源，也可上傳 UTF-8 編碼的 SKILL.md 或 ZIP。確認來源、授權和指令內容後再啟用。"}),`
+`,(0,i.jsx)(s.p,{children:"檢查更新時選擇需要的庫，核對版本後確認。正在執行的任務繼續使用原先的版本。"}),`
+`,(0,i.jsx)(s.hr,{}),`
+`,(0,i.jsxs)(s.p,{children:[(0,i.jsx)(s.a,{href:"/zh-TW/guide/quick-start.html",children:"快速開始"})," · ",(0,i.jsx)(s.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · ",(0,i.jsx)(s.a,{href:"/zh-TW/guide/updates.html",children:"版本更新"})]})]})}function d(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:s}={...l.R(),...e.components};return s?(0,i.jsx)(s,{...e,children:(0,i.jsx)(h,{...e})}):h(e)}d.__RSPRESS_PAGE_META={},d.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Fskills.md"]={toc:[],title:"Skills 技能庫",headingTitle:"Skills 技能庫",frontmatter:{}},r.d(s,{},{default:d})}}]);

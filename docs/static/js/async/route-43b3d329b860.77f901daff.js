@@ -1,0 +1,13 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["b"],{Dg(e,i,r){r.N(i);var a=r.r("X"),n=r.r("w9");function d(e){let i={a:"a",h1:"h1",h2:"h2",p:"p",...n.R(),...e.components};return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsxs)(i.h1,{id:"クイックスタート",children:[(0,a.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#クイックスタート",children:"#"}),"クイックスタート"]}),`
+`,(0,a.jsxs)(i.h2,{id:"1-runtime-を起動",children:[(0,a.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#1-runtime-を起動",children:"#"}),"1. Runtime を起動"]}),`
+`,(0,a.jsxs)(i.p,{children:[(0,a.jsx)(i.a,{href:"/ja/guide/downloads.html",children:"ダウンロードとインストール"})," · デスクトップアプリには Node.js、Runtime、MCP が含まれます。"]}),`
+`,(0,a.jsx)(i.p,{children:"デスクトップアプリをインストールして開き、ローカルサービスに接続されるまで待ちます。"}),`
+`,(0,a.jsxs)(i.h2,{id:"2-figma-でプラグインを開く",children:[(0,a.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#2-figma-でプラグインを開く",children:"#"}),"2. Figma でプラグインを開く"]}),`
+`,(0,a.jsx)(i.p,{children:"プラグインの ZIP を展開し、Figma デスクトップ版で manifest.json をインポートしてから、対象ファイルでプラグインを開きます。"}),`
+`,(0,a.jsx)(i.p,{children:(0,a.jsx)(i.a,{href:"/ja/guide/plugin-install.html",children:"プラグインの導入と更新"})}),`
+`,(0,a.jsxs)(i.h2,{id:"3-次のアイデアを伝える",children:[(0,a.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#3-次のアイデアを伝える",children:"#"}),"3. 次のアイデアを伝える"]}),`
+`,(0,a.jsx)(i.p,{children:"3 つの CLI をすべてインストールする必要がありますか？"}),`
+`,(0,a.jsx)(i.p,{children:"いいえ。インストール・ログイン済みの CLI を 1 つ使うか、OpenAI Chat Completions 互換 API を追加します。料金や権限は各サービスに従います。"}),`
+`,(0,a.jsxs)(i.p,{children:[(0,a.jsx)(i.a,{href:"/ja/guide/multi-engine.html",children:"Agent エンジン"})," · ",(0,a.jsx)(i.a,{href:"/ja/guide/custom-api-assistants.html",children:"カスタム API"})]}),`
+`,(0,a.jsx)(i.p,{children:"アシスタントと出力スタイルを選び、対話を開始。"}),`
+`,(0,a.jsxs)(i.p,{children:[(0,a.jsx)(i.a,{href:"/ja/guide/examples.html",children:"利用例とテンプレート"})," · ",(0,a.jsx)(i.a,{href:"/ja/guide/user-guide.html",children:"ユーザーガイド"})]})]})}function h(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:i}={...n.R(),...e.components};return i?(0,a.jsx)(i,{...e,children:(0,a.jsx)(d,{...e})}):d(e)}h.__RSPRESS_PAGE_META={},h.__RSPRESS_PAGE_META["ja%2Fguide%2Fquick-start.md"]={toc:[{id:"1-runtime-を起動",text:"1. Runtime を起動",depth:2},{id:"2-figma-でプラグインを開く",text:"2. Figma でプラグインを開く",depth:2},{id:"3-次のアイデアを伝える",text:"3. 次のアイデアを伝える",depth:2}],title:"クイックスタート",headingTitle:"クイックスタート",frontmatter:{}},r.d(i,{},{default:h})}}]);

@@ -1,0 +1,11 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["o"],{Ng(e,r,d){d.N(r);var h=d.r("X"),a=d.r("w9");function i(e){let r={a:"a",h1:"h1",h2:"h2",hr:"hr",p:"p",...a.R(),...e.components};return(0,h.jsxs)(h.Fragment,{children:[(0,h.jsxs)(r.h1,{id:"完整使用手册",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#完整使用手册",children:"#"}),"完整使用手册"]}),`
+`,(0,h.jsxs)(r.h2,{id:"选好文件和页面",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#选好文件和页面",children:"#"}),"选好文件和页面"]}),`
+`,(0,h.jsx)(r.p,{children:"打开 Studio，保持目标文件中的 Figma 插件运行。连接多个文件时，在桌面工作台先核对文件和页面，再开始对话。"}),`
+`,(0,h.jsxs)(r.h2,{id:"先做一页",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#先做一页",children:"#"}),"先做一页"]}),`
+`,(0,h.jsx)(r.p,{children:"说明目标用户、任务、屏幕尺寸和关键状态。先完成一张有代表性的页面，再让助手扩展流程。需要验证点击和跳转时，要求同时生成 HTML 预览。"}),`
+`,(0,h.jsxs)(r.h2,{id:"只改局部",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#只改局部",children:"#"}),"只改局部"]}),`
+`,(0,h.jsx)(r.p,{children:"在 Figma 中选中需要调整的区域，在输入框添加当前选区。检查已固定的节点，写明允许调整的内容和要保留的布局。发送前可以移除不需要的引用。"}),`
+`,(0,h.jsxs)(r.h2,{id:"管理对话",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#管理对话",children:"#"}),"管理对话"]}),`
+`,(0,h.jsx)(r.p,{children:"在历史记录中整理会话。删除本机对话后，画布上的设计仍会保留。正在执行的任务须先结束。"}),`
+`,(0,h.jsx)(r.hr,{}),`
+`,(0,h.jsxs)(r.p,{children:[(0,h.jsx)(r.a,{href:"/zh/guide/quick-start.html",children:"快速开始"})," · ",(0,h.jsx)(r.a,{href:"/zh/guide/downloads.html",children:"下载与安装"})," · ",(0,h.jsx)(r.a,{href:"/zh/guide/updates.html",children:"版本更新"})]})]})}function s(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...a.R(),...e.components};return r?(0,h.jsx)(r,{...e,children:(0,h.jsx)(i,{...e})}):i(e)}s.__RSPRESS_PAGE_META={},s.__RSPRESS_PAGE_META["zh%2Fguide%2Fuser-guide.md"]={toc:[{id:"选好文件和页面",text:"选好文件和页面",depth:2},{id:"先做一页",text:"先做一页",depth:2},{id:"只改局部",text:"只改局部",depth:2},{id:"管理对话",text:"管理对话",depth:2}],title:"完整使用手册",headingTitle:"完整使用手册",frontmatter:{}},d.d(r,{},{default:s})}}]);

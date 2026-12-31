@@ -1,0 +1,9 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["q"],{x3(e,r,h){h.N(r);var d=h.r("X"),a=h.r("w9");function s(e){let r={a:"a",h1:"h1",h2:"h2",hr:"hr",p:"p",...a.R(),...e.components};return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsxs)(r.h1,{id:"常見問題",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#常見問題",children:"#"}),"常見問題"]}),`
+`,(0,d.jsxs)(r.h2,{id:"桌面端已連線為什麼畫布仍不可用",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#桌面端已連線為什麼畫布仍不可用",children:"#"}),"桌面端已連線，為什麼畫布仍不可用？"]}),`
+`,(0,d.jsx)(r.p,{children:"開啟目標檔案和頁面，檢查外掛是否正在執行，確認匯入的是當前版本的 manifest.json。"}),`
+`,(0,d.jsxs)(r.h2,{id:"為什麼助手無法回覆",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#為什麼助手無法回覆",children:"#"}),"為什麼助手無法回覆？"]}),`
+`,(0,d.jsx)(r.p,{children:"在設定中重新檢測助手。核對登入狀態、模型許可權、額度與網路連線。如果使用自定義 API，請檢查實際響應和工具呼叫。"}),`
+`,(0,d.jsxs)(r.h2,{id:"需要安裝所有助手嗎",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#需要安裝所有助手嗎",children:"#"}),"需要安裝所有助手嗎？"]}),`
+`,(0,d.jsx)(r.p,{children:"只需準備一個可用的助手即可。"}),`
+`,(0,d.jsx)(r.hr,{}),`
+`,(0,d.jsxs)(r.p,{children:[(0,d.jsx)(r.a,{href:"/zh-TW/guide/quick-start.html",children:"快速開始"})," · ",(0,d.jsx)(r.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · ",(0,d.jsx)(r.a,{href:"/zh-TW/guide/updates.html",children:"版本更新"})]})]})}function n(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...a.R(),...e.components};return r?(0,d.jsx)(r,{...e,children:(0,d.jsx)(s,{...e})}):s(e)}n.__RSPRESS_PAGE_META={},n.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Ffaq.md"]={toc:[{id:"桌面端已連線為什麼畫布仍不可用",text:"桌面端已連線，為什麼畫布仍不可用？",depth:2},{id:"為什麼助手無法回覆",text:"為什麼助手無法回覆？",depth:2},{id:"需要安裝所有助手嗎",text:"需要安裝所有助手嗎？",depth:2}],title:"常見問題",headingTitle:"常見問題",frontmatter:{}},h.d(r,{},{default:n})}}]);

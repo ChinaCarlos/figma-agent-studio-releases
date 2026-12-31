@@ -1,0 +1,9 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([[2],{n8(e,a,r){r.N(a);var d=r.r("X"),n=r.r("w9");function i(e){let a={a:"a",h1:"h1",h2:"h2",li:"li",p:"p",ul:"ul",...n.R(),...e.components};return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsxs)(a.h1,{id:"変更履歴",children:[(0,d.jsx)(a.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#変更履歴",children:"#"}),"変更履歴"]}),`
+`,(0,d.jsxs)(a.h2,{id:"010-beta16",children:[(0,d.jsx)(a.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#010-beta16",children:"#"}),"0.1.0-beta.16"]}),`
+`,(0,d.jsx)(a.p,{children:"2026-12-30 · beta"}),`
+`,(0,d.jsxs)(a.ul,{children:[`
+`,(0,d.jsx)(a.li,{children:"画像または動画の背景では、一般設定で入力欄の不透明度を 0% から 100% まで調整できます。初期値は 70% です。文字やボタンの濃さは変わりません。"}),`
+`,(0,d.jsx)(a.li,{children:"背景画像は最大 30 MB、MP4 動画は最大 80 MB に対応しました。ファイル選択欄に上限とエラーを表示します。デスクトップ、本体サービス、プラグインを更新して Web を再読み込みしてください。"}),`
+`,(0,d.jsx)(a.li,{children:"動画背景の使用や変更の前に、動作と消費電力への影響をお知らせします。まずは 1080p 以下の短い動画をお試しください。キャンセルすると元の背景が残ります。"}),`
+`]}),`
+`,(0,d.jsxs)(a.p,{children:[(0,d.jsx)(a.a,{href:"/ja/guide/downloads.html",children:"ダウンロードとインストール"})," · ",(0,d.jsx)(a.a,{href:"/ja/guide/updates.html",children:"更新"})]})]})}function t(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:a}={...n.R(),...e.components};return a?(0,d.jsx)(a,{...e,children:(0,d.jsx)(i,{...e})}):i(e)}t.__RSPRESS_PAGE_META={},t.__RSPRESS_PAGE_META["ja%2Fguide%2Fchangelog.md"]={toc:[{id:"010-beta16",text:"0.1.0-beta.16",depth:2}],title:"変更履歴",headingTitle:"変更履歴",frontmatter:{}},r.d(a,{},{default:t})}}]);

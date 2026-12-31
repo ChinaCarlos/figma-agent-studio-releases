@@ -1,0 +1,12 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["w7"],{ib(e,r,d){d.N(r);var h=d.r("X"),a=d.r("w9");function i(e){let r={a:"a",h1:"h1",h2:"h2",hr:"hr",p:"p",...a.R(),...e.components};return(0,h.jsxs)(h.Fragment,{children:[(0,h.jsxs)(r.h1,{id:"ユーザーガイド",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#ユーザーガイド",children:"#"}),"ユーザーガイド"]}),`
+`,(0,h.jsxs)(r.h2,{id:"設計の進め方",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#設計の進め方",children:"#"}),"設計の進め方"]}),`
+`,(0,h.jsx)(r.p,{children:"目的を直接伝えてください。相談、ワイヤーフレーム、カラー UI、操作できるプレビューに応じて AI がツールを選びます。一般設定のデザインは初期状態で自動です。今回の依頼と元のデザインが優先されます。"}),`
+`,(0,h.jsx)(r.p,{children:"利用者、画面サイズ、実際の文言、主要な状態を明示してください。代表画面を整えてから他の画面へ展開し、実際の描画結果を確認します。フロー矢印は静的な注釈で、クリック可能なプロトタイプではありません。"}),`
+`,(0,h.jsxs)(r.h2,{id:"選択範囲と添付",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#選択範囲と添付",children:"#"}),"選択範囲と添付"]}),`
+`,(0,h.jsx)(r.p,{children:"Figma でレイヤーを選択し、入力欄の選択範囲追加ボタンを使います。複数選択時は一覧で対象を選べます。参照は固定され、後の選択操作では置き換わりません。送信時にファイル、ページ、ノードを再確認し、対象と子ノードに修正を限定します。"}),`
+`,(0,h.jsx)(r.p,{children:"画像やファイルは選択、ドラッグ、貼り付けで添付できます。1 メッセージにつき 8 個、各 10 MB、合計 25 MB までです。形式への対応はエンジンとローカルツールによります。"}),`
+`,(0,h.jsxs)(r.h2,{id:"会話管理",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#会話管理",children:"#"}),"会話管理"]}),`
+`,(0,h.jsx)(r.p,{children:"会話はグループ分けや一括管理が可能です。削除は確認後にローカルの関連データを消しますが、Figma レイヤーは消しません。実行中の会話は削除できません。別エンジンへ切り替えると関連会話を作成し、元のセッション ID は共有しません。"}),`
+`,(0,h.jsx)(r.p,{children:"設定には 14 種類のプリセットとカスタムテーマ、6 言語、サイズ変更、400 × 52 の mini モードがあります。進捗は実際のイベントと公開要約のみです。"}),`
+`,(0,h.jsx)(r.hr,{}),`
+`,(0,h.jsxs)(r.p,{children:[(0,h.jsx)(r.a,{href:"/ja/guide/quick-start.html",children:"クイックスタート"})," · ",(0,h.jsx)(r.a,{href:"/ja/guide/downloads.html",children:"ダウンロードとインストール"})," · ",(0,h.jsx)(r.a,{href:"/ja/guide/updates.html",children:"更新"})]})]})}function s(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...a.R(),...e.components};return r?(0,h.jsx)(r,{...e,children:(0,h.jsx)(i,{...e})}):i(e)}s.__RSPRESS_PAGE_META={},s.__RSPRESS_PAGE_META["ja%2Fguide%2Fuser-guide.md"]={toc:[{id:"設計の進め方",text:"設計の進め方",depth:2},{id:"選択範囲と添付",text:"選択範囲と添付",depth:2},{id:"会話管理",text:"会話管理",depth:2}],title:"ユーザーガイド",headingTitle:"ユーザーガイド",frontmatter:{}},d.d(r,{},{default:s})}}]);

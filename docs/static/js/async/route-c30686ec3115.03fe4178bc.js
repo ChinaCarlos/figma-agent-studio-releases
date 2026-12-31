@@ -1,0 +1,6 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["6k"],{h6(e,r,h){h.N(r);var s=h.r("X"),d=h.r("w9");function i(e){let r={a:"a",code:"code",h1:"h1",hr:"hr",p:"p",...d.R(),...e.components};return(0,s.jsxs)(s.Fragment,{children:[(0,s.jsxs)(r.h1,{id:"mcp-安装与工具",children:[(0,s.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#mcp-安装与工具",children:"#"}),"MCP 安装与工具"]}),`
+`,(0,s.jsx)(r.p,{children:"桌面应用已包含本机服务和 MCP。直接使用 Studio 内的助手时，无需再次配置。"}),`
+`,(0,s.jsx)(r.p,{children:"使用外部助手时，在桌面端「设置 → 连接与集成」选择对应助手，确认配置后重启助手。保持目标文件里的 Figma 插件运行。"}),`
+`,(0,s.jsxs)(r.p,{children:["让助手调用 ",(0,s.jsx)(r.code,{children:"list_files"}),"，确认能看到目标文件。服务更新后重新加载助手的 MCP 连接，再做一次检查。"]}),`
+`,(0,s.jsx)(r.hr,{}),`
+`,(0,s.jsxs)(r.p,{children:[(0,s.jsx)(r.a,{href:"/zh/guide/quick-start.html",children:"快速开始"})," · ",(0,s.jsx)(r.a,{href:"/zh/guide/downloads.html",children:"下载与安装"})," · ",(0,s.jsx)(r.a,{href:"/zh/guide/updates.html",children:"版本更新"})]})]})}function n(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...d.R(),...e.components};return r?(0,s.jsx)(r,{...e,children:(0,s.jsx)(i,{...e})}):i(e)}n.__RSPRESS_PAGE_META={},n.__RSPRESS_PAGE_META["zh%2Fguide%2Fmcp.md"]={toc:[],title:"MCP 安装与工具",headingTitle:"MCP 安装与工具",frontmatter:{}},h.d(r,{},{default:n})}}]);

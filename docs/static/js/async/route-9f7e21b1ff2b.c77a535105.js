@@ -1,0 +1,11 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["cp"],{IO(e,r,d){d.N(r);var h=d.r("X"),a=d.r("w9");function i(e){let r={a:"a",h1:"h1",h2:"h2",hr:"hr",p:"p",...a.R(),...e.components};return(0,h.jsxs)(h.Fragment,{children:[(0,h.jsxs)(r.h1,{id:"完整使用手冊",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#完整使用手冊",children:"#"}),"完整使用手冊"]}),`
+`,(0,h.jsxs)(r.h2,{id:"選好檔案和頁面",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#選好檔案和頁面",children:"#"}),"選好檔案和頁面"]}),`
+`,(0,h.jsx)(r.p,{children:"開啟 Studio，保持目標檔案中的 Figma 外掛執行。連線多個檔案時，在桌面工作臺先核對檔案和頁面，再開始對話。"}),`
+`,(0,h.jsxs)(r.h2,{id:"先做一頁",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#先做一頁",children:"#"}),"先做一頁"]}),`
+`,(0,h.jsx)(r.p,{children:"說明目標使用者、任務、螢幕尺寸和關鍵狀態。先完成一張有代表性的頁面，再讓助手擴充套件流程。需要驗證點選和跳轉時，要求同時生成 HTML 預覽。"}),`
+`,(0,h.jsxs)(r.h2,{id:"只改區域性",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#只改區域性",children:"#"}),"只改區域性"]}),`
+`,(0,h.jsx)(r.p,{children:"在 Figma 中選中需要調整的區域，在輸入框添加當前選區。檢查已固定的節點，寫明允許調整的內容和要保留的佈局。傳送前可以移除不需要的引用。"}),`
+`,(0,h.jsxs)(r.h2,{id:"管理對話",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#管理對話",children:"#"}),"管理對話"]}),`
+`,(0,h.jsx)(r.p,{children:"在歷史記錄中整理會話。刪除本機對話後，畫布上的設計仍會保留。正在執行的任務須先結束。"}),`
+`,(0,h.jsx)(r.hr,{}),`
+`,(0,h.jsxs)(r.p,{children:[(0,h.jsx)(r.a,{href:"/zh-TW/guide/quick-start.html",children:"快速開始"})," · ",(0,h.jsx)(r.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · ",(0,h.jsx)(r.a,{href:"/zh-TW/guide/updates.html",children:"版本更新"})]})]})}function s(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...a.R(),...e.components};return r?(0,h.jsx)(r,{...e,children:(0,h.jsx)(i,{...e})}):i(e)}s.__RSPRESS_PAGE_META={},s.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Fuser-guide.md"]={toc:[{id:"選好檔案和頁面",text:"選好檔案和頁面",depth:2},{id:"先做一頁",text:"先做一頁",depth:2},{id:"只改區域性",text:"只改區域性",depth:2},{id:"管理對話",text:"管理對話",depth:2}],title:"完整使用手冊",headingTitle:"完整使用手冊",frontmatter:{}},d.d(r,{},{default:s})}}]);

@@ -1,0 +1,6 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["cps"],{pX(e,s,r){r.N(s);var i=r.r("X"),l=r.r("w9");function h(e){let s={a:"a",h1:"h1",hr:"hr",p:"p",...l.R(),...e.components};return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsxs)(s.h1,{id:"skills-技能库",children:[(0,i.jsx)(s.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#skills-技能库",children:"#"}),"Skills 技能库"]}),`
+`,(0,i.jsx)(s.p,{children:"在「设置 → Skills」查看随应用提供的技能库。可以关闭暂时不用的库，在对话中查看本次实际读取的技能。"}),`
+`,(0,i.jsx)(s.p,{children:"使用团队规范时，可添加公开 GitHub 来源，也可上传 UTF-8 编码的 SKILL.md 或 ZIP。确认来源、授权和指令内容后再启用。"}),`
+`,(0,i.jsx)(s.p,{children:"检查更新时选择需要的库，核对版本后确认。正在运行的任务继续使用原先的版本。"}),`
+`,(0,i.jsx)(s.hr,{}),`
+`,(0,i.jsxs)(s.p,{children:[(0,i.jsx)(s.a,{href:"/zh/guide/quick-start.html",children:"快速开始"})," · ",(0,i.jsx)(s.a,{href:"/zh/guide/downloads.html",children:"下载与安装"})," · ",(0,i.jsx)(s.a,{href:"/zh/guide/updates.html",children:"版本更新"})]})]})}function d(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:s}={...l.R(),...e.components};return s?(0,i.jsx)(s,{...e,children:(0,i.jsx)(h,{...e})}):h(e)}d.__RSPRESS_PAGE_META={},d.__RSPRESS_PAGE_META["zh%2Fguide%2Fskills.md"]={toc:[],title:"Skills 技能库",headingTitle:"Skills 技能库",frontmatter:{}},r.d(s,{},{default:d})}}]);

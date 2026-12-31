@@ -1,0 +1,6 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["1o"],{vU(e,r,s){s.N(r);var d=s.r("X"),h=s.r("w9");function i(e){let r={a:"a",code:"code",h1:"h1",hr:"hr",p:"p",...h.R(),...e.components};return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsxs)(r.h1,{id:"mcp-安裝與工具",children:[(0,d.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#mcp-安裝與工具",children:"#"}),"MCP 安裝與工具"]}),`
+`,(0,d.jsx)(r.p,{children:"桌面應用已包含本機服務和 MCP。直接使用 Studio 內的助手時，無需再次配置。"}),`
+`,(0,d.jsx)(r.p,{children:"使用外部助手時，在桌面端「設定 → 連線與整合」選擇對應助手，確認配置後重啟助手。保持目標檔案裡的 Figma 外掛執行。"}),`
+`,(0,d.jsxs)(r.p,{children:["讓助手呼叫 ",(0,d.jsx)(r.code,{children:"list_files"}),"，確認能看到目標檔案。服務更新後重新載入助手的 MCP 連線，再做一次檢查。"]}),`
+`,(0,d.jsx)(r.hr,{}),`
+`,(0,d.jsxs)(r.p,{children:[(0,d.jsx)(r.a,{href:"/zh-TW/guide/quick-start.html",children:"快速開始"})," · ",(0,d.jsx)(r.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · ",(0,d.jsx)(r.a,{href:"/zh-TW/guide/updates.html",children:"版本更新"})]})]})}function n(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...h.R(),...e.components};return r?(0,d.jsx)(r,{...e,children:(0,d.jsx)(i,{...e})}):i(e)}n.__RSPRESS_PAGE_META={},n.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Fmcp.md"]={toc:[],title:"MCP 安裝與工具",headingTitle:"MCP 安裝與工具",frontmatter:{}},s.d(r,{},{default:n})}}]);
