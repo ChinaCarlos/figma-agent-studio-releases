@@ -1,0 +1,13 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["zj"],{Jy(e,i,h){h.N(i);var d=h.r("X"),r=h.r("w9");function s(e){let i={a:"a",h1:"h1",h2:"h2",p:"p",...r.R(),...e.components};return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsxs)(i.h1,{id:"快速开始",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#快速开始",children:"#"}),"快速开始"]}),`
+`,(0,d.jsxs)(i.h2,{id:"1-启动本地服务",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#1-启动本地服务",children:"#"}),"1. 启动本地服务"]}),`
+`,(0,d.jsxs)(i.p,{children:[(0,d.jsx)(i.a,{href:"/zh/guide/downloads.html",children:"下载与安装"})," · 桌面应用自带 Node.js、Runtime 和 MCP。"]}),`
+`,(0,d.jsx)(i.p,{children:"安装并打开桌面应用，等待本地服务连接。Studio 会自动同步 Figma 插件。"}),`
+`,(0,d.jsxs)(i.h2,{id:"2-在-figma-中导入插件",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#2-在-figma-中导入插件",children:"#"}),"2. 在 Figma 中导入插件"]}),`
+`,(0,d.jsx)(i.p,{children:"在「设置 → 组件与更新 → Figma 插件」查看 manifest.json 路径，在 Figma Desktop 导入清单并打开插件。独立 ZIP 可选。"}),`
+`,(0,d.jsx)(i.p,{children:(0,d.jsx)(i.a,{href:"/zh/guide/plugin-install.html",children:"插件安装与更新"})}),`
+`,(0,d.jsxs)(i.h2,{id:"3-描述你想要的页面",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#3-描述你想要的页面",children:"#"}),"3. 描述你想要的页面"]}),`
+`,(0,d.jsx)(i.p,{children:"需要同时安装 Codex、Claude Code 和 Cursor 吗？"}),`
+`,(0,d.jsx)(i.p,{children:"不需要。选择一个已经安装并登录的 CLI 即可，也可以添加兼容 OpenAI Chat Completions 的 API 助手。模型账号、费用与权限由你选择的服务提供。"}),`
+`,(0,d.jsxs)(i.p,{children:[(0,d.jsx)(i.a,{href:"/zh/guide/multi-engine.html",children:"多 Agent 引擎"})," · ",(0,d.jsx)(i.a,{href:"/zh/guide/custom-api-assistants.html",children:"自定义 API 助手"})]}),`
+`,(0,d.jsx)(i.p,{children:"选好 AI 助手和设计模式，发出第一条需求。"}),`
+`,(0,d.jsxs)(i.p,{children:[(0,d.jsx)(i.a,{href:"/zh/guide/examples.html",children:"使用场景与示例"})," · ",(0,d.jsx)(i.a,{href:"/zh/guide/user-guide.html",children:"完整使用手册"})]})]})}function a(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:i}={...r.R(),...e.components};return i?(0,d.jsx)(i,{...e,children:(0,d.jsx)(s,{...e})}):s(e)}a.__RSPRESS_PAGE_META={},a.__RSPRESS_PAGE_META["zh%2Fguide%2Fquick-start.md"]={toc:[{id:"1-启动本地服务",text:"1. 启动本地服务",depth:2},{id:"2-在-figma-中导入插件",text:"2. 在 Figma 中导入插件",depth:2},{id:"3-描述你想要的页面",text:"3. 描述你想要的页面",depth:2}],title:"快速开始",headingTitle:"快速开始",frontmatter:{}},h.d(i,{},{default:a})}}]);

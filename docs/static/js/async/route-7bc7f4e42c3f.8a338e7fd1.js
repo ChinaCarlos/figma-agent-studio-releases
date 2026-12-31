@@ -1,0 +1,11 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["2r"],{Hk(e,i,n){n.N(i);var a=n.r("X"),s=n.r("w9");function t(e){let i={a:"a",h1:"h1",h2:"h2",li:"li",p:"p",ul:"ul",...s.R(),...e.components};return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsxs)(i.h1,{id:"changelog",children:[(0,a.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#changelog",children:"#"}),"Changelog"]}),`
+`,(0,a.jsxs)(i.h2,{id:"010-beta18",children:[(0,a.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#010-beta18",children:"#"}),"0.1.0-beta.18"]}),`
+`,(0,a.jsx)(i.p,{children:"2026-12-31 · beta"}),`
+`,(0,a.jsxs)(i.ul,{children:[`
+`,(0,a.jsx)(i.li,{children:"Organize chats and files in local projects. Reference specific versions, save reviews, export ZIPs and open project folders on desktop."}),`
+`,(0,a.jsx)(i.li,{children:"Use Settings in the desktop sidebar for previews, Skills, updates and integrations."}),`
+`,(0,a.jsx)(i.li,{children:"Studio now revokes the old connection immediately when you switch Figma files or plugin instances. Switching pages in a file still works."}),`
+`,(0,a.jsx)(i.li,{children:"DingTalk login, separate document authorization and writing skills are available. Desktop prepares the plugin and service. The web workspace supports installation and recovery."}),`
+`,(0,a.jsx)(i.li,{children:"Users of the original beta.16 should install this update manually from the website to switch to the new update channel."}),`
+`]}),`
+`,(0,a.jsxs)(i.p,{children:[(0,a.jsx)(i.a,{href:"/guide/downloads.html",children:"Downloads & installation"})," · ",(0,a.jsx)(i.a,{href:"/guide/updates.html",children:"Updates"})]})]})}function l(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:i}={...s.R(),...e.components};return i?(0,a.jsx)(i,{...e,children:(0,a.jsx)(t,{...e})}):t(e)}l.__RSPRESS_PAGE_META={},l.__RSPRESS_PAGE_META["guide%2Fchangelog.md"]={toc:[{id:"010-beta18",text:"0.1.0-beta.18",depth:2}],title:"Changelog",headingTitle:"Changelog",frontmatter:{}},n.d(i,{},{default:l})}}]);

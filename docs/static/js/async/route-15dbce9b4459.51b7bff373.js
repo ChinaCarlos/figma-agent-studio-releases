@@ -1,0 +1,11 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["c"],{aa(e,r,i){i.N(r);var a=i.r("X"),d=i.r("w9");function l(e){let r={a:"a",h1:"h1",h2:"h2",li:"li",p:"p",ul:"ul",...d.R(),...e.components};return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsxs)(r.h1,{id:"история-изменений",children:[(0,a.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#история-изменений",children:"#"}),"История изменений"]}),`
+`,(0,a.jsxs)(r.h2,{id:"010-beta18",children:[(0,a.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#010-beta18",children:"#"}),"0.1.0-beta.18"]}),`
+`,(0,a.jsx)(r.p,{children:"2026-12-31 · beta"}),`
+`,(0,a.jsxs)(r.ul,{children:[`
+`,(0,a.jsx)(r.li,{children:"В локальных проектах можно группировать чаты и файлы, выбирать версии, сохранять рецензии, экспортировать ZIP и открывать папку проекта."}),`
+`,(0,a.jsx)(r.li,{children:"Предпросмотр, Skills, обновления и интеграции доступны через настройки."}),`
+`,(0,a.jsx)(r.li,{children:"При смене файла Figma или экземпляра плагина доступ прежнего подключения сразу отзывается. Переключение страниц в том же файле работает как прежде."}),`
+`,(0,a.jsx)(r.li,{children:"Добавлены вход в DingTalk, отдельная авторизация документов, навыки письма, автоматическая установка плагина и установка веб-приложения."}),`
+`,(0,a.jsx)(r.li,{children:"Пользователям исходной beta.16 нужно один раз обновиться вручную с сайта."}),`
+`]}),`
+`,(0,a.jsxs)(r.p,{children:[(0,a.jsx)(r.a,{href:"/ru/guide/downloads.html",children:"Загрузка и установка"})," · ",(0,a.jsx)(r.a,{href:"/ru/guide/updates.html",children:"Обновления"})]})]})}function n(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...d.R(),...e.components};return r?(0,a.jsx)(r,{...e,children:(0,a.jsx)(l,{...e})}):l(e)}n.__RSPRESS_PAGE_META={},n.__RSPRESS_PAGE_META["ru%2Fguide%2Fchangelog.md"]={toc:[{id:"010-beta18",text:"0.1.0-beta.18",depth:2}],title:"История изменений",headingTitle:"История изменений",frontmatter:{}},i.d(r,{},{default:n})}}]);

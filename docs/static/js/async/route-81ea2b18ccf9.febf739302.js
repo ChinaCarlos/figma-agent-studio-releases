@@ -1,0 +1,11 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["rr"],{tr(e,i,s){s.N(i);var n=s.r("X"),r=s.r("w9");function t(e){let i={a:"a",h1:"h1",h2:"h2",li:"li",p:"p",ul:"ul",...r.R(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsxs)(i.h1,{id:"historique",children:[(0,n.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#historique",children:"#"}),"Historique"]}),`
+`,(0,n.jsxs)(i.h2,{id:"010-beta18",children:[(0,n.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#010-beta18",children:"#"}),"0.1.0-beta.18"]}),`
+`,(0,n.jsx)(i.p,{children:"2026-12-31 · beta"}),`
+`,(0,n.jsxs)(i.ul,{children:[`
+`,(0,n.jsx)(i.li,{children:"Classez les discussions et fichiers par projet local, référencez une version, figez une revue, exportez un ZIP et ouvrez le dossier du projet."}),`
+`,(0,n.jsx)(i.li,{children:"Aperçus, Skills, mises à jour et intégrations sont réunis dans les réglages."}),`
+`,(0,n.jsx)(i.li,{children:"Lors d’un changement de fichier Figma ou d’instance du plugin, les droits de l’ancienne connexion sont révoqués immédiatement. La navigation entre les pages du même fichier reste possible."}),`
+`,(0,n.jsx)(i.li,{children:"Connexion DingTalk, autorisation distincte des documents, compétences de rédaction, préparation automatique du plugin et installation de l’application web."}),`
+`,(0,n.jsx)(i.li,{children:"Depuis la version beta.16 initiale, effectuez une première mise à jour manuelle depuis le site."}),`
+`]}),`
+`,(0,n.jsxs)(i.p,{children:[(0,n.jsx)(i.a,{href:"/fr/guide/downloads.html",children:"Téléchargement et installation"})," · ",(0,n.jsx)(i.a,{href:"/fr/guide/updates.html",children:"Mises à jour"})]})]})}function a(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:i}={...r.R(),...e.components};return i?(0,n.jsx)(i,{...e,children:(0,n.jsx)(t,{...e})}):t(e)}a.__RSPRESS_PAGE_META={},a.__RSPRESS_PAGE_META["fr%2Fguide%2Fchangelog.md"]={toc:[{id:"010-beta18",text:"0.1.0-beta.18",depth:2}],title:"Historique",headingTitle:"Historique",frontmatter:{}},s.d(i,{},{default:a})}}]);

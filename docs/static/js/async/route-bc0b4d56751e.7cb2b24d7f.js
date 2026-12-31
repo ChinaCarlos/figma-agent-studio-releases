@@ -1,0 +1,9 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["l"],{M0(e,r,a){a.N(r);var h=a.r("X"),t=a.r("w9");function d(e){let r={a:"a",blockquote:"blockquote",h1:"h1",h2:"h2",hr:"hr",p:"p",...t.R(),...e.components};return(0,h.jsxs)(h.Fragment,{children:[(0,h.jsxs)(r.h1,{id:"更新",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#更新",children:"#"}),"更新"]}),`
+`,(0,h.jsxs)(r.blockquote,{children:[`
+`,(0,h.jsx)(r.p,{children:"beta.16 以前をお使いの場合は、このページからデスクトップ版 beta.18 を一度だけ手動でダウンロードしてインストールしてください。beta.16 を再インストールしても更新先は変わりません。移行後は「設定 → 更新とコンポーネント」で更新を確認できます。"}),`
+`]}),`
+`,(0,h.jsxs)(r.h2,{id:"デスクトップアプリとローカルコンポーネント",children:[(0,h.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#デスクトップアプリとローカルコンポーネント",children:"#"}),"デスクトップアプリとローカルコンポーネント"]}),`
+`,(0,h.jsx)(r.p,{children:"実行中のタスクを終了してプレビューを閉じ、「設定 → 更新とコンポーネント」を開きます。操作を選ぶと確認画面が表示されます。対象とバージョンを確認してから、インストール、更新、アンインストールを確定してください。キャンセルするとファイルは変更されません。ローカルの配布ファイルを使用し、チャット、設定、グローバルインストールは保持されます。"}),`
+`,(0,h.jsx)(r.p,{children:"デスクトップアプリの更新には専用の署名付き配信を使用します。検証用公開鍵と更新先を設定したビルドで「更新とコンポーネント」を開き、更新の確認、ダウンロード、再起動を行ってください。"}),`
+`,(0,h.jsx)(r.hr,{}),`
+`,(0,h.jsxs)(r.p,{children:[(0,h.jsx)(r.a,{href:"/ja/guide/quick-start.html",children:"クイックスタート"})," · ",(0,h.jsx)(r.a,{href:"/ja/guide/downloads.html",children:"ダウンロードとインストール"})," · ",(0,h.jsx)(r.a,{href:"/ja/guide/changelog.html",children:"変更履歴"})]})]})}function s(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...t.R(),...e.components};return r?(0,h.jsx)(r,{...e,children:(0,h.jsx)(d,{...e})}):d(e)}s.__RSPRESS_PAGE_META={},s.__RSPRESS_PAGE_META["ja%2Fguide%2Fupdates.md"]={toc:[{id:"デスクトップアプリとローカルコンポーネント",text:"デスクトップアプリとローカルコンポーネント",depth:2}],title:"更新",headingTitle:"更新",frontmatter:{}},a.d(r,{},{default:s})}}]);

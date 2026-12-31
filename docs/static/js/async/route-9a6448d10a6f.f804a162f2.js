@@ -1,0 +1,8 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["i"],{Ac(e,r,h){h.N(r);var t=h.r("X"),s=h.r("w9");function n(e){let r={a:"a",blockquote:"blockquote",h1:"h1",hr:"hr",p:"p",...s.R(),...e.components};return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsxs)(r.h1,{id:"版本更新",children:[(0,t.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#版本更新",children:"#"}),"版本更新"]}),`
+`,(0,t.jsxs)(r.blockquote,{children:[`
+`,(0,t.jsx)(r.p,{children:"使用 beta.16 或更早版本時，請從本頁手動下載並安裝一次桌面版 beta.18。重灌 beta.16 仍會使用舊地址。升級後可在「設定 → 元件與更新」檢查更新。"}),`
+`]}),`
+`,(0,t.jsx)(r.p,{children:"結束當前任務並關閉預覽，備份重要檔案。下載與裝置匹配的安裝包，安裝後重新開啟桌面應用。"}),`
+`,(0,t.jsx)(r.p,{children:"在「設定 → 元件與更新」核對本機服務與外掛版本。更新外掛後重新開啟，重新整理 Web 頁面。外部助手請重新載入 MCP 連線。"}),`
+`,(0,t.jsx)(r.hr,{}),`
+`,(0,t.jsxs)(r.p,{children:[(0,t.jsx)(r.a,{href:"/zh-TW/guide/quick-start.html",children:"快速開始"})," · ",(0,t.jsx)(r.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · ",(0,t.jsx)(r.a,{href:"/zh-TW/guide/changelog.html",children:"更新記錄"})]})]})}function d(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...s.R(),...e.components};return r?(0,t.jsx)(r,{...e,children:(0,t.jsx)(n,{...e})}):n(e)}d.__RSPRESS_PAGE_META={},d.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Fupdates.md"]={toc:[],title:"版本更新",headingTitle:"版本更新",frontmatter:{}},h.d(r,{},{default:d})}}]);

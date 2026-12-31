@@ -1,9 +1,0 @@
-"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([["l"],{M0(e,r,h){h.N(r);var a=h.r("X"),d=h.r("w9");function s(e){let r={a:"a",blockquote:"blockquote",h1:"h1",h2:"h2",hr:"hr",p:"p",...d.R(),...e.components};return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsxs)(r.h1,{id:"更新",children:[(0,a.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#更新",children:"#"}),"更新"]}),`
-`,(0,a.jsxs)(r.blockquote,{children:[`
-`,(0,a.jsx)(r.p,{children:"以前の更新先を使用している場合は、次のデスクトップ版が公開されたときに一度だけ、このページから手動でダウンロードしてインストールしてください。現在の公開版 beta.16 を再インストールする必要はありません。"}),`
-`]}),`
-`,(0,a.jsxs)(r.h2,{id:"デスクトップアプリとローカルコンポーネント",children:[(0,a.jsx)(r.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#デスクトップアプリとローカルコンポーネント",children:"#"}),"デスクトップアプリとローカルコンポーネント"]}),`
-`,(0,a.jsx)(r.p,{children:"実行中のタスクを終了してプレビューを閉じ、「設定 → 更新とコンポーネント」を開きます。操作を選ぶと確認画面が表示されます。対象とバージョンを確認してから、インストール、更新、アンインストールを確定してください。キャンセルするとファイルは変更されません。ローカルの配布ファイルを使用し、チャット、設定、グローバルインストールは保持されます。"}),`
-`,(0,a.jsx)(r.p,{children:"デスクトップアプリの更新には専用の署名付き配信を使用します。検証用公開鍵と更新先を設定したビルドで「更新とコンポーネント」を開き、更新の確認、ダウンロード、再起動を行ってください。"}),`
-`,(0,a.jsx)(r.hr,{}),`
-`,(0,a.jsxs)(r.p,{children:[(0,a.jsx)(r.a,{href:"/ja/guide/quick-start.html",children:"クイックスタート"})," · ",(0,a.jsx)(r.a,{href:"/ja/guide/downloads.html",children:"ダウンロードとインストール"})," · ",(0,a.jsx)(r.a,{href:"/ja/guide/changelog.html",children:"変更履歴"})]})]})}function t(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:r}={...d.R(),...e.components};return r?(0,a.jsx)(r,{...e,children:(0,a.jsx)(s,{...e})}):s(e)}t.__RSPRESS_PAGE_META={},t.__RSPRESS_PAGE_META["ja%2Fguide%2Fupdates.md"]={toc:[{id:"デスクトップアプリとローカルコンポーネント",text:"デスクトップアプリとローカルコンポーネント",depth:2}],title:"更新",headingTitle:"更新",frontmatter:{}},h.d(r,{},{default:t})}}]);

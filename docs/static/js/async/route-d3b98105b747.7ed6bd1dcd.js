@@ -1,0 +1,13 @@
+"use strict";(self.rspackChunkfigma_agent_studio_docs=self.rspackChunkfigma_agent_studio_docs||[]).push([[9],{fZ(e,i,h){h.N(i);var d=h.r("X"),r=h.r("w9");function s(e){let i={a:"a",h1:"h1",h2:"h2",p:"p",...r.R(),...e.components};return(0,d.jsxs)(d.Fragment,{children:[(0,d.jsxs)(i.h1,{id:"快速開始",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#快速開始",children:"#"}),"快速開始"]}),`
+`,(0,d.jsxs)(i.h2,{id:"1-啟動本地服務",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#1-啟動本地服務",children:"#"}),"1. 啟動本地服務"]}),`
+`,(0,d.jsxs)(i.p,{children:[(0,d.jsx)(i.a,{href:"/zh-TW/guide/downloads.html",children:"下載與安裝"})," · 桌面應用自帶 Node.js、Runtime 和 MCP。"]}),`
+`,(0,d.jsx)(i.p,{children:"安裝並開啟桌面應用，等待本地服務連線。Studio 會自動同步 Figma 外掛。"}),`
+`,(0,d.jsxs)(i.h2,{id:"2-在-figma-中匯入外掛",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#2-在-figma-中匯入外掛",children:"#"}),"2. 在 Figma 中匯入外掛"]}),`
+`,(0,d.jsx)(i.p,{children:"在「設定 → 元件與更新 → Figma 外掛」檢視 manifest.json 路徑，在 Figma Desktop 匯入清單並開啟外掛。獨立 ZIP 可選。"}),`
+`,(0,d.jsx)(i.p,{children:(0,d.jsx)(i.a,{href:"/zh-TW/guide/plugin-install.html",children:"外掛安裝與更新"})}),`
+`,(0,d.jsxs)(i.h2,{id:"3-描述你想要的頁面",children:[(0,d.jsx)(i.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#3-描述你想要的頁面",children:"#"}),"3. 描述你想要的頁面"]}),`
+`,(0,d.jsx)(i.p,{children:"需要同時安裝 Codex、Claude Code 和 Cursor 嗎？"}),`
+`,(0,d.jsx)(i.p,{children:"不需要。選擇一個已經安裝並登入的 CLI 即可，也可以新增相容 OpenAI Chat Completions 的 API 助手。模型賬號、費用與許可權由你選擇的服務提供。"}),`
+`,(0,d.jsxs)(i.p,{children:[(0,d.jsx)(i.a,{href:"/zh-TW/guide/multi-engine.html",children:"多 Agent 引擎"})," · ",(0,d.jsx)(i.a,{href:"/zh-TW/guide/custom-api-assistants.html",children:"自定義 API 助手"})]}),`
+`,(0,d.jsx)(i.p,{children:"選好 AI 助手和設計模式，發出第一條需求。"}),`
+`,(0,d.jsxs)(i.p,{children:[(0,d.jsx)(i.a,{href:"/zh-TW/guide/examples.html",children:"使用場景與示例"})," · ",(0,d.jsx)(i.a,{href:"/zh-TW/guide/user-guide.html",children:"完整使用手冊"})]})]})}function a(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{},{wrapper:i}={...r.R(),...e.components};return i?(0,d.jsx)(i,{...e,children:(0,d.jsx)(s,{...e})}):s(e)}a.__RSPRESS_PAGE_META={},a.__RSPRESS_PAGE_META["zh-TW%2Fguide%2Fquick-start.md"]={toc:[{id:"1-啟動本地服務",text:"1. 啟動本地服務",depth:2},{id:"2-在-figma-中匯入外掛",text:"2. 在 Figma 中匯入外掛",depth:2},{id:"3-描述你想要的頁面",text:"3. 描述你想要的頁面",depth:2}],title:"快速開始",headingTitle:"快速開始",frontmatter:{}},h.d(i,{},{default:a})}}]);
