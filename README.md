@@ -16,4 +16,8 @@
 
 [插件与 Web 更新清单](https://github.com/ChinaCarlos/figma-agent-studio-releases/releases/download/studio-updates/components.json) · [桌面测试版更新清单](https://github.com/ChinaCarlos/figma-agent-studio-releases/releases/download/desktop-updates/beta.json)
 
-本仓库用于分发公开安装包、版本信息和官网静态页面。问题反馈请勿附带账号凭据、私有文件或本机插件目录。使用条款见 [LICENSE](LICENSE)。
+本仓库用于分发公开安装包、版本信息和官网静态页面。问题反馈请勿附带账号凭据、私有文件或本机插件目录。
+
+## 使用许可
+
+当前许可仅允许非商业使用原版软件。商用、企业内部生产、接单、提供付费服务、修改或二次开发前，须取得权利人的书面许可。详见[许可协议](LICENSE)。
